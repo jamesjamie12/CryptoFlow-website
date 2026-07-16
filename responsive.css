@@ -1,0 +1,48 @@
+/* Tablet */
+@media (min-width: 451px) and (max-width: 1024px) {
+    .hero{
+        flex-direction: column;
+    }
+    .pricing-con{
+        flex-direction: column;
+        padding: 60px;
+        gap: 30px;
+    }
+    .footer-botton{
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+    nav{
+        display: none;
+    }
+
+    .header-btn{
+        display: none;
+    }
+
+    .hero{
+        flex-direction: column;
+    }
+
+    .features-con{
+        flex-direction: column;
+    }
+    .security{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .pricing-con{
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .faq-sec{
+        width: 100%;
+    }
+}
